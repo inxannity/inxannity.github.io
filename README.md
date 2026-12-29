@@ -3,7 +3,7 @@
 ## Projects
 ### Project 1
   - description
-  - links
+  - [StudyBuddy_Website](https://sites.google.com/bard.edu/study-budy/home?authuser=2)
 
 ### Project 2
   - description
