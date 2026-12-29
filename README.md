@@ -4,6 +4,8 @@
 ### Project 1
   - description
   - [StudyBuddy_Website](https://sites.google.com/bard.edu/study-budy/home?authuser=2)
+  - [Highschool_3DModeling_Website](https://sites.google.com/bard.edu/study-budy/home?authuser=2](https://xantaraskyjam.weebly.com/))
+
 
 ### Project 2
   - description
