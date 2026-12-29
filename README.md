@@ -6,8 +6,8 @@
   - links
 
 ### Project 2
-  -description
-  -links
+  - description
+  - links
 
 # Education
   - Bard College
