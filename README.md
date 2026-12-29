@@ -5,6 +5,8 @@
   - description
   - [StudyBuddy_Website](https://sites.google.com/bard.edu/study-budy/home?authuser=2)
   - [Highschool_3DModeling_Website](https://xantaraskyjam.weebly.com/)
+  - [To_Steal_a_Star](https://github.com/inxannity/To_Steal_a_Star) (work in progress - senior project)
+
 
 
 ### Project 2
